@@ -36,18 +36,14 @@
 
 <img src="./assets/h-analytics.svg" width="100%" alt="GitHub analytics"/>
 
-<table>
-<tr>
-<td align="center"><img height="190" src="https://github-readme-stats.vercel.app/api?username=dhruvmehta221105&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&border_radius=16"/></td>
-<td align="center"><img height="190" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmehta221105&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=16"/></td>
-</tr>
-</table>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=dhruvmehta221105&show_icons=true&theme=tokyonight&hide_border=true&border_radius=16"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmehta221105&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=16"/>
 
 <img src="https://streak-stats.demolab.com?user=dhruvmehta221105&theme=tokyonight&hide_border=true&border_radius=16"/>
 
 <br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dhruvmehta221105&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph&bg_color=0b1120&border_radius=16"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dhruvmehta221105&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Graph"/>
 
 <img src="./assets/h-contrib.svg" width="100%" alt="Contribution world"/>
 
