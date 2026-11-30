@@ -4,7 +4,7 @@
 
 <br>
 
-<a href="https://dhruv-portfolio-iota-liard.vercel.app/"><img src="./assets/btn-portfolio.svg" width="190" alt="Portfolio"/></a>
+<a href="https://dhruvmehta.vercel.app/"><img src="./assets/btn-portfolio.svg" width="190" alt="Portfolio"/></a>
 <a href="https://github.com/dhruvmehta221105"><img src="./assets/btn-github.svg" width="190" alt="GitHub"/></a>
 <a href="https://www.linkedin.com/in/dhruv-mehta-bab17b31a"><img src="./assets/btn-linkedin.svg" width="190" alt="LinkedIn"/></a>
 <a href="mailto:dhruv.mehta3141@gmail.com"><img src="./assets/btn-email.svg" width="190" alt="Email"/></a>
